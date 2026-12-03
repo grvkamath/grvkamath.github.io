@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Postdoctoral Fellow with the [Department of Linguistics at UT Austin]((https://liberalarts.utexas.edu/linguistics/)), working under [Kyle Mahowald](https://mahowak.github.io) and [Kanishka Misra](https://kanishka.website). 
+I am a Postdoctoral Fellow with the [Department of Linguistics at UT Austin](https://liberalarts.utexas.edu/linguistics/), working under [Kyle Mahowald](https://mahowak.github.io) and [Kanishka Misra](https://kanishka.website). 
 I recently completed my Ph.D. in Linguistics at [McGill University](https://www.mcgill.ca/linguistics/) and [Mila - Quebec AI Institute](https://mila.quebec), where I was supervised by [Siva Reddy](https://sivareddy.in), and funded by a doctoral grant from the Fonds de Recherche du Québec.
 
 I’m interested in the ways in which linguistics / cognitive science can inform our understanding of LLMs, and, conversely, how LLMs can inform theories of linguistics. For example: how do LLMs process specific linguistic structures, and how does this compare to humans? Can we use LLMs to annotate, at scale, the ways in which people actually use language? And, more broadly, what systems of meaning representation can we come up with?
