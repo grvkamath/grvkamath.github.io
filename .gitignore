@@ -1,2 +1,6 @@
 _site/
 
+vendor/
+.bundle/
+.jekyll-cache/
+.sass-cache/

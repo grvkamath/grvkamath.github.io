@@ -16,13 +16,19 @@ I think I've got things running smoothly and fixed some major bugs, but feel fre
 
 See more info at https://academicpages.github.io/
 
-## To run locally (not on GitHub Pages, to serve on your own computer)
+## Previewing this site locally
 
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+One-time setup (macOS): `brew install ruby@3.3`, then `make setup`.
+
+Then, whenever you want to preview:
+
+```
+make serve
+```
+
+and open http://localhost:4000. Pages reload automatically when you save a file. Restart `make serve` after editing `_config.yml`. Stop it with Ctrl-C.
+
+Other commands: `make build` (build once into `_site/`) and `make clean`.
 
 # Changelog -- bugfixes and enhancements
 

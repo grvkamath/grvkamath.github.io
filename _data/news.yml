@@ -1,0 +1,10 @@
+# News items, shown newest-first on the home page (latest 5) and at /news/ (all).
+# Add an entry at the top:
+#   - date: 2026-12-01        # YYYY-MM-DD
+#     text: "Short announcement. **Markdown** and [links](https://example.com) work."
+
+- date: 2026-11-03
+  text: "I successfully defended my Ph.D. dissertation at McGill University, entitled 'Distributional Meaning in and With Language Models'! 🎉🎉🎉 (I'll upload the PDF here soon!)"
+
+- date: 2026-12-01
+  text: "I've started as a Postdoctoral Fellow at [UT Austin's Department of Linguistics](https://liberalarts.utexas.edu/linguistics/), working under (the amazing) [Kyle Mahowald](https://mahowak.github.io) and [Kanishka Misra](https://kanishka.website)! ⭐️🇺🇸🤠"

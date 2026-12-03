@@ -82,7 +82,7 @@ analytics:
 author:
   name             : 
   avatar           : "profile.jpg"
-  bio              : "You can reach me at: gaurav[dot]kamath\n[at]mail[dot]mcgill[dot]ca"
+  bio              : "You can reach me at: gkamath\n[at]utexas[dot]edu"
   location         : 
   employer         :
   pubmed           : 
@@ -146,6 +146,8 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - Makefile
+  - Gemfile.lock
 keep_files:
   - .git
   - .svn

@@ -1,0 +1,29 @@
+/* ==========================================================================
+   News feed (_includes/news.html)
+   ========================================================================== */
+
+.news-list {
+  list-style: none;
+  margin: 0 0 1em 0;
+  padding: 0;
+}
+
+.news-item {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 0.5em;
+}
+
+.news-date {
+  flex: 0 0 5.5em;
+  color: $gray;
+  font-variant-numeric: tabular-nums;
+}
+
+.news-text {
+  flex: 1;
+}
+
+.news-more {
+  font-size: $type-size-6;
+}
