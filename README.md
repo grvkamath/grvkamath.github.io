@@ -28,7 +28,7 @@ make serve
 
 and open http://localhost:4000. Pages reload automatically when you save a file. Restart `make serve` after editing `_config.yml`. Stop it with Ctrl-C.
 
-Other commands: `make build` (build once into `_site/`) and `make clean`.
+Other commands: `make stop` (stop a server left running in the background), `make build` (build once into `_site/`) and `make clean`.
 
 # Changelog -- bugfixes and enhancements
 

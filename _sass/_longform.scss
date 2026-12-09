@@ -1,0 +1,19 @@
+/* ==========================================================================
+   Long-form reading pages (wrap content in <div class="longform" markdown="1">)
+   ========================================================================== */
+
+.longform {
+  p {
+    line-height: 1.75;
+    margin-bottom: 1.3em;
+  }
+
+  h2 {
+    margin-top: 2.5em;
+  }
+
+  h3 {
+    margin-top: 2em;
+  }
+
+}
