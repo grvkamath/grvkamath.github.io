@@ -5,6 +5,7 @@ description: Publications that I've contributed to.
 permalink: /research/
 author_profile: true
 ---
+See my [Google Scholar](https://scholar.google.com/citations?user=loIgKB0AAAAJ&hl=en) for the most up-to-date list of publications.
 
 (* denotes equal, joint first-author contribution; ♢ denotes core, but not first-author contribution)
 
